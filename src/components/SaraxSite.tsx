@@ -1007,7 +1007,8 @@ export default function SaraxSite() {
 
     const updateHeader = () => {
       rafId = 0;
-      const scrolled = window.scrollY > 24;
+      const scrollTop = window.scrollY || document.documentElement.scrollTop || 0;
+      const scrolled = scrollTop > 24;
       setHeaderScrolled((prev) => (prev === scrolled ? prev : scrolled));
 
       const probeY = 36;
@@ -1186,14 +1187,14 @@ export default function SaraxSite() {
       <header
         className={`fixed top-0 left-0 right-0 z-40 transition-colors duration-300 ${
           mobileMenuOpen
-            ? "bg-transparent border-b border-transparent text-[#EFECE6]"
+            ? "bg-[#101210] border-b border-[#EFECE6]/10 text-[#EFECE6]"
             : headerTheme === "light"
-            ? "bg-[#EFECE6]/82 backdrop-blur-md border-b border-[#1A1D1A]/10 text-[#1A1D1A]"
+            ? "bg-[#EFECE6]/90 backdrop-blur-md border-b border-[#1A1D1A]/10 text-[#1A1D1A]"
             : headerTheme === "dark"
-            ? "bg-[#101210]/78 backdrop-blur-md border-b border-[#EFECE6]/10 text-[#EFECE6]"
+            ? "bg-[#101210]/85 backdrop-blur-md border-b border-[#EFECE6]/10 text-[#EFECE6]"
             : headerScrolled
-            ? "bg-[#2A3029]/78 backdrop-blur-md border-b border-[#EFECE6]/12 text-[#EFECE6]"
-            : "bg-transparent border-b border-transparent text-[#EFECE6]"
+            ? "bg-[#2A3029]/85 backdrop-blur-md border-b border-[#EFECE6]/15 text-[#EFECE6]"
+            : "bg-[#2A3029]/80 sm:bg-transparent backdrop-blur-md sm:backdrop-blur-none border-b border-[#EFECE6]/10 sm:border-transparent text-[#EFECE6]"
         }`}
       >
         <div className="max-w-[1440px] mx-auto px-6 sm:px-10 h-14 sm:h-16 flex items-center justify-between">
