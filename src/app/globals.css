@@ -18,7 +18,7 @@ body {
   letter-spacing: -0.045em;
 }
 
-/* Custom vertical scrollbar — Saráx palette */
+/* Custom vertical scrollbar — Sarax palette */
 @supports not selector(::-webkit-scrollbar) {
   html {
     scrollbar-width: thin;

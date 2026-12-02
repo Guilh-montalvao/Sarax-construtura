@@ -1,4 +1,4 @@
-# Saráx Construtora & Incorporadora
+# Sarax Construtora & Incorporadora
 
 Projeto Next.js (App Router) + TypeScript + Tailwind CSS com:
 - **Three.js** (Shader GLSL mineral verde-oliva `#555F54` no Hero)
@@ -17,5 +17,5 @@ npm run dev
 Depois abra `http://localhost:3000` no navegador.
 
 ## Próximos passos recomendados
-1. Substitua as imagens da Unsplash em `src/components/SaraxSite.tsx` pelas fotos reais das obras da Saráx e da fábrica Elevatta (colocando-as em `public/images/`).
+1. Substitua as imagens da Unsplash em `src/components/SaraxSite.tsx` pelas fotos reais das obras da Sarax e da fábrica Elevatta (colocando-as em `public/images/`).
 2. Conecte o formulário de **Estudo de Viabilidade** diretamente à URL oficial do WhatsApp (`https://wa.me/55...`) ou a uma API route em `src/app/api/`.

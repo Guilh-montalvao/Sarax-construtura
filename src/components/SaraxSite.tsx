@@ -156,7 +156,7 @@ const FIVE_ERRORS: ErrorItem[] = [
     impact: "Estouro de 18% a 30% no custo final",
     title: "Começar a obra sem projetos compatibilizados.",
     truth:
-      "Quando arquitetônico, estrutural, elétrico e hidráulico não conversam antes da fundação, a equipe quebra parede pronta e refaz serviço pago duas vezes. Na Saráx, o canteiro só abre com compatibilização fechada.",
+      "Quando arquitetônico, estrutural, elétrico e hidráulico não conversam antes da fundação, a equipe quebra parede pronta e refaz serviço pago duas vezes. Na Sarax, o canteiro só abre com compatibilização fechada.",
   },
   {
     num: "02",
@@ -177,7 +177,7 @@ const FIVE_ERRORS: ErrorItem[] = [
     impact: "Desvalorização e manutenção precoce",
     title: "Economizar no que fica escondido sob o revestimento.",
     truth:
-      "Cortar custo em impermeabilização de baldrame, drenagem ou bitola de aço não aparece na foto da entrega, mas vira infiltração e trinca em dois anos. A qualidade da Saráx começa exatamente no que ninguém vê.",
+      "Cortar custo em impermeabilização de baldrame, drenagem ou bitola de aço não aparece na foto da entrega, mas vira infiltração e trinca em dois anos. A qualidade da Sarax começa exatamente no que ninguém vê.",
   },
   {
     num: "05",
@@ -205,7 +205,7 @@ function SaraxWordmark({
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
       className={className}
-      aria-label="Saráx Construtora & Incorporadora"
+      aria-label="Sarax Construtora & Incorporadora"
     >
       <path
         d="M44.5 19.5C42.8 11.2 35.2 6 24.8 6C13.2 6 5.5 12.6 5.5 21.8C5.5 23.2 5.7 24.5 6.1 25.8H17.2C16.8 24.7 16.6 23.6 16.6 22.3C16.6 17.8 19.8 15.2 24.8 15.2C29.6 15.2 32.8 17.5 33.8 21.5H44.5V19.5Z"
@@ -615,7 +615,7 @@ function HeroPhotoMask() {
       >
         <img
           src="/images/sarax-tapume.jpg"
-          alt="Tapume de obra Saráx Construtora & Incorporadora — Solidez, inovação e compromisso"
+          alt="Tapume de obra Sarax Construtora & Incorporadora — Solidez, inovação e compromisso"
           className="w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-[#101210]/20 via-transparent to-transparent pointer-events-none" />
@@ -886,7 +886,7 @@ function SaraxIntro({ onComplete }: { onComplete: () => void }) {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
         >
-          Saráx · Brasília — DF
+          Sarax · Brasília — DF
         </motion.span>
         <span className="tabular-nums font-medium text-[#EFECE6]/80">
           {String(progress).padStart(2, "0")}%
@@ -1362,7 +1362,7 @@ export default function SaraxSite() {
               >
                 <img
                   src="/images/hero-collage.png"
-                  alt="Colagem arquitetônica Saráx — blocos de concreto, escadas helicoidais, arco estrutural e esquadros de engenharia"
+                  alt="Colagem arquitetônica Sarax — blocos de concreto, escadas helicoidais, arco estrutural e esquadros de engenharia"
                   className="w-full max-w-[520px] lg:max-w-[560px] h-auto object-contain select-none drop-shadow-[0_28px_48px_rgba(16,18,16,0.38)]"
                   draggable={false}
                 />
@@ -1479,7 +1479,7 @@ export default function SaraxSite() {
           >
             <img
               src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1800&q=85"
-              alt="Residência finalizada Saráx"
+              alt="Residência finalizada Sarax"
               draggable={false}
               className="absolute inset-0 w-full h-full object-cover pointer-events-none"
             />
@@ -1563,7 +1563,7 @@ export default function SaraxSite() {
             </div>
             <div className="lg:col-span-5">
               <p className="text-base text-[#EFECE6]/68 leading-relaxed">
-                Compare o desembolso real de uma obra gerida pela Saráx ao longo
+                Compare o desembolso real de uma obra gerida pela Sarax ao longo
                 de 18 meses frente ao valor de mercado de um imóvel equivalente
                 pronto.
               </p>
@@ -1624,7 +1624,7 @@ export default function SaraxSite() {
             <div className="lg:col-span-5 space-y-8">
               <div className="border-b border-[#EFECE6]/10 pb-6">
                 <div className="text-xs uppercase tracking-[0.14em] text-[#EFECE6]/50 mb-2">
-                  Desembolso Saráx (Custo Real Estimado)
+                  Desembolso Sarax (Custo Real Estimado)
                 </div>
                 <div className="text-3xl sm:text-4xl font-medium">
                   <AnimatedBRL value={financialModel.totalCost} />
@@ -1677,7 +1677,7 @@ export default function SaraxSite() {
                   </span>
                   <span className="inline-flex items-center gap-2">
                     <span className="w-3 h-[2px] bg-[#B67E4A] inline-block" />
-                    Desembolso Saráx
+                    Desembolso Sarax
                   </span>
                 </div>
               </div>
@@ -1761,7 +1761,7 @@ export default function SaraxSite() {
                           maximumFractionDigits: 0,
                         }).format(Number(val)),
                         name === "desembolso"
-                          ? "Desembolso Saráx"
+                          ? "Desembolso Sarax"
                           : "Valor de Mercado",
                       ]}
                     />
@@ -1846,7 +1846,7 @@ export default function SaraxSite() {
               <p className="text-base sm:text-lg text-[#EFECE6]/72 leading-relaxed">
                 Mais do que um casal: uma equipe movida por propósito. Liderada
                 pelo engenheiro civil Marcos Antonio Rodrigues de Sousa e pela
-                sócia Fabianne Rosa Pereira de Sousa, a Saráx acompanha cada
+                sócia Fabianne Rosa Pereira de Sousa, a Sarax acompanha cada
                 etapa da obra de perto — com planejamento rigoroso para evitar
                 gastos inesperados e total respeito ao cronograma.
               </p>
@@ -1891,7 +1891,7 @@ export default function SaraxSite() {
               <div className="aspect-[4/5] overflow-hidden bg-[#1A1D1A]">
                 <img
                   src="https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=900&q=85"
-                  alt="Acabamento interno contemporâneo Saráx"
+                  alt="Acabamento interno contemporâneo Sarax"
                   className="w-full h-full object-cover"
                 />
               </div>
@@ -1908,7 +1908,7 @@ export default function SaraxSite() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 py-14 text-sm text-[#EFECE6]/65">
             <div className="space-y-2">
               <div className="text-[#EFECE6] font-medium">
-                Saráx Construtora &amp; Incorporadora
+                Sarax Construtora &amp; Incorporadora
               </div>
               <div>Construção &amp; Reforma estratégica</div>
               <div>Construindo sonhos. Entregando valor.</div>
@@ -2046,7 +2046,7 @@ export default function SaraxSite() {
                     onSubmit={(e) => {
                       e.preventDefault();
                       const msg = [
-                        "Olá, equipe Saráx! Gostaria de solicitar um Estudo de Viabilidade.",
+                        "Olá, equipe Sarax! Gostaria de solicitar um Estudo de Viabilidade.",
                         `• Nome: ${formData.nome}`,
                         `• WhatsApp: ${formData.whatsapp}`,
                         `• Objetivo: ${formData.objetivo}`,
@@ -2184,7 +2184,7 @@ export default function SaraxSite() {
                       Solicitação pronta no WhatsApp.
                     </h4>
                     <p className="text-base text-[#1A1D1A]/72 leading-relaxed">
-                      Abrimos o WhatsApp da engenharia Saráx com os dados do seu
+                      Abrimos o WhatsApp da engenharia Sarax com os dados do seu
                       projeto ({formData.objetivo}, {formData.area}). Caso a
                       janela não tenha aberto automaticamente, clique abaixo ou
                       envie para{" "}
@@ -2200,7 +2200,7 @@ export default function SaraxSite() {
                       <a
                         href={`https://wa.me/5561999723584?text=${encodeURIComponent(
                           [
-                            "Olá, equipe Saráx! Gostaria de solicitar um Estudo de Viabilidade.",
+                            "Olá, equipe Sarax! Gostaria de solicitar um Estudo de Viabilidade.",
                             `• Nome: ${formData.nome}`,
                             `• WhatsApp: ${formData.whatsapp}`,
                             `• Objetivo: ${formData.objetivo}`,
